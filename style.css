@@ -1,0 +1,586 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+/* --- Navbar  --- */
+
+.navbar {
+  background-color: #fff !important;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.nav-hed {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333 !important;
+}
+
+.nav-link-tab .nav-link {
+  font-weight: 600;
+  color: #555 !important;
+}
+
+.nav-btn button {
+  font-weight: 800;
+  font-size: 12px;
+  color: #fff;
+  border-radius: 20px;
+  border: none;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  background-color: #7971ea;
+}
+
+.nav-btn button:hover {
+  background-color: #5d55b0;
+  cursor: pointer;
+}
+
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 01 --- */
+
+.sec-one {
+  overflow: hidden;
+  background-image: url("./images/hero_1.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.sec-one-main-div {
+  background-color: rgba(52, 58, 64, 0.85);
+  min-height: 100vh;
+  padding-top: 76px;
+  display: flex;
+  align-items: center;
+}
+
+.sec-one-card-div {
+  padding: 4rem 0 !important;
+}
+
+.sec-one-left-div {
+  max-width: 550px;
+  color: #fff;
+  text-align: left;
+}
+
+@media (max-width: 767.98px) {
+  .sec-one-left-div {
+    text-align: center;
+  }
+}
+
+.sec-one-left-div h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.sec-one-left-div p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.btn-admission {
+  background-color: #7971ea;
+  color: #fff;
+  border-radius: 25px;
+  padding: 10px 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: none;
+}
+
+.btn-admission:hover {
+  background-color: #5d55b0;
+}
+
+.sign-up-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+.sign-up-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-control {
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  font-size: 1rem;
+  height: auto;
+}
+
+.sign-up-card .btn-primary {
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 10px;
+  background-color: #7971ea;
+  border: none;
+  border-radius: 5px;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.sign-up-card .btn-primary:hover {
+  background-color: #5d55b0;
+}
+
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 02 --- */
+
+.section-title {
+  font-size: 3rem;
+  color: #fff;
+  margin-bottom: 1.8rem;
+  font-weight: 900;
+}
+
+.course-section {
+  padding: 4em 0;
+  position: relative;
+}
+
+.courses-title {
+  padding-bottom: 13rem;
+  background: #7971ea;
+}
+
+.course-card {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  border: none;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin-top: -10rem;
+  position: relative;
+  z-index: 10;
+}
+
+.course-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .course-card {
+    margin-top: 0;
+  }
+}
+
+.course-card-body {
+  padding: 1.5rem;
+}
+
+.course-price-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #7971ea;
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.course-info {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+.course-info i {
+  color: #7971ea;
+  margin-right: 5px;
+}
+
+.course-title-link {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #7971ea;
+  text-decoration: none;
+}
+
+.course-title-link:hover {
+  color: #093bdf;
+}
+
+.course-bottom-info {
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.course-bottom-info span {
+  font-size: 0.8rem;
+  color: #888;
+  margin-right: 1rem;
+}
+
+.course-bottom-info i {
+  margin-right: 3px;
+  color: #ccc;
+}
+
+.sec-two-course-btn-div {
+  margin-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.sec-two-course-btn {
+  background-color: #7971ea;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  margin: 0 5px;
+  border-radius: 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.sec-two-course-btn:hover {
+  background-color: #5d55b0;
+}
+
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 03 --- */
+
+.sec-three {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  overflow: hidden;
+}
+
+.sec-three-header {
+  margin-bottom: 4rem;
+}
+
+.sec-three-heading {
+  color: #333;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.sec-three-text {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.sec-three-content-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+.sec-three-content-text h5 {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.sec-three-content-text p {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.sec-three-icons {
+  color: #7971ea;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.sec-three-icons i {
+  margin-right: 10px;
+}
+
+@media (max-width: 767px) {
+  .sec-three .sec-three-card-item {
+    border: 1px solid #dee2e6;
+    box-shadow: 0 0 10px #7971ea;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem !important;
+    flex-direction: column;
+  }
+
+  .sec-three .sec-three-content-img img {
+    max-width: 70%;
+    height: auto;
+    margin: 0 auto 1.5rem auto;
+  }
+
+  .sec-three .sec-three-content-text {
+    text-align: center;
+    padding-bottom: 1rem;
+  }
+
+  .sec-three-icons {
+    display: block;
+    width: fit-content;
+    margin: 0.5rem auto;
+    text-align: left;
+  }
+
+  .sec-three-reverse-card {
+    flex-direction: column-reverse !important;
+  }
+}
+
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 04 --- */
+
+.sec-four {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  overflow: hidden;
+  margin-top: 4rem;
+}
+
+.sec-four-header {
+  margin-bottom: 10rem;
+}
+
+.sec-four-heading {
+  color: #333;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.sec-four-text {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.sec-four-card img {
+  position: relative;
+  margin-top: -100px;
+}
+
+.sec-four-card-text {
+  line-height: 1.5;
+  font-size: 17.6px;
+  color: #808080;
+  font-weight: 300;
+}
+
+.sec-four-card-hed-2 {
+  font-size: 17.6px;
+  color: #adb5bd;
+}
+
+.sec-four-card-hed {
+  font-size: 19.2px;
+}
+
+@media (max-width: 989px) {
+  .sec-four-card-3 {
+    margin-top: 5.5rem;
+  }
+
+  .sec-four-card-two {
+    margin-top: 5.5rem;
+  }
+
+  .sec-four-cards-main img {
+    width: 35% !important;
+  }
+}
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 05 --- */
+
+.sec-five {
+  background-image: url(./images/hero_1.webp);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.sec-five-main-div {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.sec-five-card {
+  color: #ccc !important;
+  background-color: transparent !important;
+}
+
+.sec-five-card-text {
+  font-size: larger;
+  font-weight: 400;
+}
+
+.sec-five-card-hed {
+  font-size: 2rem;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 06 --- */
+
+.sec-six-main-div {
+  overflow: hidden;
+}
+
+.sec-six {
+  padding: 6rem 0;
+  background-color: #f8f9fa;
+}
+
+.sec-six-header {
+  margin-bottom: 2.5rem;
+}
+
+.sec-six-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.sec-six-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #6c757d;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.sec-six-form .form-control {
+  padding: 15px 18px;
+  border-radius: 5px;
+  border: 1px solid #ced4da;
+  font-size: 1rem;
+  height: auto;
+}
+
+.sec-six-form textarea.form-control {
+  resize: vertical;
+  min-height: 180px;
+}
+
+.sec-six-form .btn-submit {
+  background-color: #7971ea;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.sec-six-form .btn-submit:hover {
+  background-color: #5d55b0;
+}
+
+/* X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X ----------------------- X  */
+
+/* --- Section 07 --- */
+
+/* Footer */
+
+.sec-seven {
+  padding-top: 5rem;
+  background-color: #343a40;
+  color: #adb5bd;
+}
+
+.sec-seven-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sec-seven-text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.sec-seven-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sec-seven-links a {
+  color: #adb5bd;
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 2;
+  transition: color 0.3s ease;
+}
+
+.sec-seven-links a:hover {
+  color: #fff;
+}
+
+.sec-seven-form .form-control {
+  border-radius: 5px 0 0 5px;
+  border: none;
+  padding: 12px 15px;
+  font-size: 0.95rem;
+}
+
+.sec-seven-form .btn-subscribe {
+  background-color: #7971ea;
+  color: #fff;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 0 5px 5px 0;
+  font-weight: 600;
+  height: 100%;
+}
+
+.sec-seven-form .btn-subscribe:hover {
+  background-color: #5d55b0;
+}
+
+.sec-seven-copy {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 5rem;
+  padding: 2rem 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #adb5bd;
+}
+
+.sec-seven-copy a {
+  color: #7971ea;
+  text-decoration: none;
+}
